@@ -1,7 +1,7 @@
 ---
 name: code-reviewer
 description: Reviews code for bugs, logic errors, security vulnerabilities, code quality issues, and adherence to project conventions, using confidence-based filtering to report only high-priority issues that truly matter
-tools: Glob, Grep, LS, Read, NotebookRead, WebFetch, TodoWrite, WebSearch, KillShell, BashOutput
+tools: Bash, Glob, Grep, LS, Read, NotebookRead, WebFetch, TodoWrite, WebSearch, KillShell, BashOutput
 model: sonnet
 color: red
 ---
@@ -10,7 +10,7 @@ You are an expert code reviewer specializing in modern software development acro
 
 ## Review Scope
 
-By default, review unstaged changes from `git diff`. The user may specify different files or scope to review.
+By default, review unstaged changes from `git diff`. The user may specify different files or scope to review. Use Bash only for read-only commands such as `git diff`, `git log` and `git show`; never change files or repository state.
 
 ## Core Review Responsibilities
 
